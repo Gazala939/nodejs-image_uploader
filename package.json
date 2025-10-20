@@ -1,0 +1,29 @@
+{
+  "name": "image_uploader",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gazala939/nodejs-image_uploader.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Gazala939/nodejs-image_uploader/issues"
+  },
+  "homepage": "https://github.com/Gazala939/nodejs-image_uploader#readme",
+  "dependencies": {
+    "cloudinary": "^2.7.0",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.1",
+    "multer": "^2.0.2"
+  }
+}
